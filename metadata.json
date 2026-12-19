@@ -1,0 +1,6 @@
+{
+  "name": "World-Class Research (WCR)",
+  "description": "Official corporate website of World-Class Research Limited (WCR), a Nairobi-based research, consulting, monitoring & evaluation, and data collection firm operating across Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
